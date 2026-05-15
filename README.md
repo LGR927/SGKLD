@@ -14,21 +14,8 @@ SGKLD is a CLIP-enhanced framework for occluded person Re-identification (ReID),
 
 ## Reproduction
 ### Note
-The training weights and datasets used in the paper will be publicly available upon paper acceptance. Currently, only the code is released.
+The code will be publicly available upon paper acceptance.
 
-### Code
-[https://github.com/LGR927/SGKLD](https://github.com/LGR927/SGKLD)
-
-### Training Command
-```bash
-source activate (your env)
-cd ../(your path)
-pip install -r requirements.txt
-# Stage 1 training
-python train_stage1.py --config configs/stage1.yaml
-# Stage 2 training
-python train_stage2.py --config configs/stage2.yaml
-```
 
 ## Citation
 If you find SGKLD useful in your research, please consider citing our paper once it is published.
